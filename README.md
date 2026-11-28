@@ -131,6 +131,32 @@ I enjoy working on real-world security problems, analyzing technical evidence, e
   <img src="assets/terminal-divider.gif" width="100%" alt="Terminal divider" />
 </div>
 
+<div align="center">
+  <img src="assets/terminal-divider.gif" width="100%" alt="Terminal divider" />
+</div>
+
+## `platforms` — Hacking & Learning Platforms
+
+<div align="center">
+
+<a href="https://tryhackme.com/p/Hanlala">
+  <img src="https://img.shields.io/badge/TryHackMe-Hanlala-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe Profile"/>
+</a>
+
+<a href="https://app.hackthebox.com/users/3918084">
+  <img src="https://img.shields.io/badge/Hack_The_Box-Profile-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black" alt="Hack The Box Profile"/>
+</a>
+
+<br/><br/>
+
+**Hands-on cybersecurity practice, penetration testing labs, security challenges and continuous technical development.**
+
+</div>
+
+<div align="center">
+  <img src="assets/terminal-divider.gif" width="100%" alt="Terminal divider" />
+</div>
+
 ## `projects` — Featured Work
 
 ### 01. CyberSight
