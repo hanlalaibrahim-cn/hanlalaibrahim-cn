@@ -149,54 +149,6 @@ I enjoy working on real-world security problems, analyzing technical evidence, e
   <img src="assets/terminal-divider.gif" width="100%" alt="Terminal divider" />
 </div>
 
-## `projects` — Featured Work
-
-### 01. CyberSight
-
-**Active Directory Attack Path Analysis & Risk Assessment**
-
-A cybersecurity platform focused on analyzing Active Directory environments, generating attack paths, and presenting security risks through graph-based visualization.
-
-- Active Directory object inventory
-- Attack-path generation and visualization
-- Risk assessment and analysis
-- Security findings and reporting
-
-`Python` `Flask` `Active Directory` `Graph Analysis`
-
-### 02. Web Security Scanner
-
-**Local Web Security Assessment Tool**
-
-A project focused on developing a cross-platform web security scanner for authorized environments.
-
-- Modular vulnerability detection architecture
-- Safe and controlled scanning
-- Evidence-based vulnerability reporting
-- Actionable remediation recommendations
-
-`Go` `Wails` `SQLite` `Security Engineering`
-
-### 03. SOC Detection & Investigation Lab
-
-**Security Monitoring and Threat Investigation**
-
-A practical security analysis environment focused on investigating suspicious activity using Windows and Linux logs.
-
-- Windows Event Log analysis
-- Linux security log investigation
-- Process execution analysis
-- Lateral movement investigation
-- C2 beaconing analysis
-
-`Elastic Stack` `Kibana` `Windows Logs` `Linux`
-
-> Project descriptions represent development and research focus. Implementation status and public source availability should be indicated in each project's own repository.
-
-<div align="center">
-  <img src="assets/terminal-divider.gif" width="100%" alt="Terminal divider" />
-</div>
-
 ## `research` — Areas of Interest
 
 - Web Application Penetration Testing
