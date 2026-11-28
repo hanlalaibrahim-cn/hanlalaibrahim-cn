@@ -59,13 +59,9 @@ I enjoy working on real-world security problems, analyzing technical evidence, e
 
 <div align="center">
 
-<a href="https://ine.com/">
-<img src="https://img.shields.io/badge/INE-eCPPT-00ff41?style=for-the-badge&logo=hackthebox&logoColor=black" alt="INE eCPPT" />
-</a>
+<img src="https://img.shields.io/badge/INE-eCPPT-222222?style=for-the-badge&logoColor=white&labelColor=E85D04" alt="INE eCPPT" />
 
-<a href="https://ine.com/">
-<img src="https://img.shields.io/badge/INE-eCIR-00ff41?style=for-the-badge&logo=security&logoColor=black" alt="INE eCIR" />
-</a>
+<img src="https://img.shields.io/badge/INE-eCIR-222222?style=for-the-badge&logoColor=white&labelColor=E85D04" alt="INE eCIR" />
 
 </div>
 
@@ -126,10 +122,6 @@ I enjoy working on real-world security problems, analyzing technical evidence, e
 <p>
 <img src="https://skillicons.dev/icons?i=kali,linux,windows,ubuntu,docker" />
 </p>
-
-<div align="center">
-  <img src="assets/terminal-divider.gif" width="100%" alt="Terminal divider" />
-</div>
 
 <div align="center">
   <img src="assets/terminal-divider.gif" width="100%" alt="Terminal divider" />
