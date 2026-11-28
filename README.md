@@ -148,7 +148,7 @@ A cybersecurity platform focused on analyzing Active Directory environments, gen
 
 `Python` `Flask` `Active Directory` `Graph Analysis`
 
-### 02. CASE-0001 — Web Security Scanner
+### 02. Web Security Scanner
 
 **Local Web Security Assessment Tool**
 
