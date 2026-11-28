@@ -227,11 +227,7 @@ A practical security analysis environment focused on investigating suspicious ac
 [![Email](https://img.shields.io/badge/Gmail-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hanlalaibrahim1@gmail.com)
 <!-- Add your LinkedIn and professional email links here -->
 
-</div>
-
-<div align="center">
-  <img src="assets/terminal-divider.gif" width="100%" alt="Terminal divider" />
-</div>
+---
 
 <div align="center">
 
