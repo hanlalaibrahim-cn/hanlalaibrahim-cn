@@ -17,6 +17,10 @@
 
 # `HANLALA IBRAHIM`
 
+<div align="center">
+  <img src="assets/terminal-divider.gif" width="100%" alt="Terminal divider" />
+</div>
+
 ### CYBERSECURITY ANALYST
 **Penetration Tester · Incident Responder · Security Researcher**
 
@@ -49,7 +53,9 @@ My professional interests combine offensive security and defensive security, all
 
 I enjoy working on real-world security problems, analyzing technical evidence, exploring attack paths, and building tools that improve security assessment and investigation.
 
----
+<div align="center">
+  <img src="assets/terminal-divider.gif" width="100%" alt="Terminal divider" />
+</div>
 
 ## `certifications` — Professional Credentials
 
@@ -70,7 +76,9 @@ I enjoy working on real-world security problems, analyzing technical evidence, e
 | eCPPT | INE | Professional Penetration Testing |
 | eCIR | INE | Incident Response |
 
----
+<div align="center">
+  <img src="assets/terminal-divider.gif" width="100%" alt="Terminal divider" />
+</div>
 
 ## `expertise` — Core Competencies
 
@@ -84,7 +92,9 @@ I enjoy working on real-world security problems, analyzing technical evidence, e
 | Security Operations | SIEM, Event Correlation, Threat Detection |
 | Security Engineering | Automation, Tool Development, Security Testing |
 
----
+<div align="center">
+  <img src="assets/terminal-divider.gif" width="100%" alt="Terminal divider" />
+</div>
 
 ## `arsenal` — Technical Stack
 
@@ -119,7 +129,9 @@ I enjoy working on real-world security problems, analyzing technical evidence, e
 <img src="https://skillicons.dev/icons?i=kali,linux,windows,ubuntu,docker" />
 </p>
 
----
+<div align="center">
+  <img src="assets/terminal-divider.gif" width="100%" alt="Terminal divider" />
+</div>
 
 ## `projects` — Featured Work
 
@@ -165,7 +177,9 @@ A practical security analysis environment focused on investigating suspicious ac
 
 > Project descriptions represent development and research focus. Implementation status and public source availability should be indicated in each project's own repository.
 
----
+<div align="center">
+  <img src="assets/terminal-divider.gif" width="100%" alt="Terminal divider" />
+</div>
 
 ## `research` — Areas of Interest
 
@@ -180,7 +194,9 @@ A practical security analysis environment focused on investigating suspicious ac
 - Detection Engineering
 - Cybersecurity Tool Development
 
----
+<div align="center">
+  <img src="assets/terminal-divider.gif" width="100%" alt="Terminal divider" />
+</div>
 
 ## `statistics` — GitHub Activity
 
@@ -196,7 +212,9 @@ A practical security analysis environment focused on investigating suspicious ac
 
 </div>
 
----
+<div align="center">
+  <img src="assets/terminal-divider.gif" width="100%" alt="Terminal divider" />
+</div>
 
 ## `connect` — Let's Connect
 
@@ -206,11 +224,14 @@ A practical security analysis environment focused on investigating suspicious ac
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hanlala-ibrahim/)
 
+[![Email](https://img.shields.io/badge/Gmail-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hanlalaibrahim1@gmail.com)
 <!-- Add your LinkedIn and professional email links here -->
 
 </div>
 
----
+<div align="center">
+  <img src="assets/terminal-divider.gif" width="100%" alt="Terminal divider" />
+</div>
 
 <div align="center">
 
