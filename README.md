@@ -17,10 +17,6 @@
 
 # `HANLALA IBRAHIM`
 
-<div align="center">
-  <img src="assets/terminal-divider.gif" width="100%" alt="Terminal divider" />
-</div>
-
 ### CYBERSECURITY ANALYST
 **Penetration Tester · Incident Responder · Security Researcher**
 
@@ -30,7 +26,9 @@
 
 </div>
 
----
+<div align="center">
+  <img src="assets/terminal-divider.gif" width="100%" alt="Terminal divider" />
+</div>
 
 ## `whoami` — About Me
 
