@@ -232,13 +232,17 @@ A practical security analysis environment focused on investigating suspicious ac
 <div align="center">
 
 ```bash
-[+] IDENTIFY       Security weaknesses
-[+] ANALYZE        Attack surfaces
-[+] EXPLOIT        Validate vulnerabilities
-[+] INVESTIGATE    Security incidents
-[+] SECURE         Build stronger defenses
-
-root@hanlalaibrahim:~$ echo "Stay curious. Stay secure."
+┌──[ HANLALA IBRAHIM ]────────────────────────┐
+│                                             │
+│  [+] IDENTIFY      →  Security Weaknesses   │
+│  [+] ANALYZE       →  Attack Surfaces       │
+│  [+] EXPLOIT       →  Validate Vulnerabilities│
+│  [+] INVESTIGATE   →  Security Incidents    │
+│  [+] SECURE        →  Stronger Defenses     │
+│                                             │
+│  root@hanlala:~$ echo "Stay curious.       │
+│                         Stay secure."       │
+└─────────────────────────────────────────────┘
 ```
 
 ### `IDENTIFY. EXPLOIT. INVESTIGATE. SECURE.`
