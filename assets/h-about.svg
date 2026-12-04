@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 52" width="1000" height="52" role="img" aria-label="About">
+<defs><linearGradient id="f" x1="0" x2="1"><stop offset="0" stop-color="#2dd4bf" stop-opacity="0.7"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></linearGradient></defs>
+<style>text{font-family:'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}</style>
+<text x="0" y="34" font-size="14" fill="#f5a524">// 01</text>
+<text x="62" y="36" font-size="24" font-weight="700" letter-spacing="4" fill="#e6edf3">ABOUT</text>
+<rect x="176" y="27" width="824" height="2" fill="url(#f)"/>
+<rect y="26" width="36" height="4" rx="2" fill="#2dd4bf"><animate attributeName="x" from="176" to="960" dur="3.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0" dur="3.5s" repeatCount="indefinite"/></rect>
+</svg>

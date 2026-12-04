@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 214 34" width="214" height="34" role="img" aria-label="Instagram">
+<style>text{font-family:'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;font-size:13px;font-weight:700;letter-spacing:1px}</style>
+<clipPath id="c"><rect width="214" height="34" rx="6"/></clipPath>
+<g clip-path="url(#c)"><rect width="107" height="34" fill="#0d1117"/><rect x="107" width="107" height="34" fill="#f5a524"/></g>
+<rect x="0.5" y="0.5" width="213" height="33" rx="6" fill="none" stroke="#f5a524" stroke-opacity="0.6"/>
+<text x="54" y="22" text-anchor="middle" fill="#e6edf3">INSTAGRAM</text>
+<text x="160" y="22" text-anchor="middle" fill="#07090d">NOMAD.SEC</text>
+</svg>
