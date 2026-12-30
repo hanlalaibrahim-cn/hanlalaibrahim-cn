@@ -1,30 +1,24 @@
-<div align="center"> <img src="assets/banner.svg" alt="Hanlala Ibrahim, cybersecurity analyst and researcher" width="100%"> <br> <img src="assets/b-role.svg" alt="Role: cybersecurity analyst" height="34"> <img src="assets/b-ecppt.svg" alt="INE eCPPT, in preparation" height="34"> <img src="assets/b-ecir.svg" alt="INE eCIR, in preparation" height="34"> </div> <br> <img src="assets/terminal.svg" alt="Terminal session: whoami, focus areas, current builds and exam schedule" width="100%">
+<div align="center">
 
+<img src="assets/hero.svg" width="100%" alt="Hanlala Ibrahim, hacker, cybersecurity analyst and researcher">
+<img src="assets/ecppt.svg" width="49%" alt="INE eCPPT"> <img src="assets/ecir.svg" width="49%" alt="INE eCIR">
+<img src="assets/h-chain.svg" width="100%" alt="Every attack leaves a log">
+<img src="assets/chain.svg" width="100%" alt="Password spray 4625, Kerberoasting 4769, lateral movement 4624, DCSync 4662">
+<img src="assets/h-projects.svg" width="100%" alt="Projects">
+<a href="https://github.com/hanlalaibrahim-cn/CyberSight"><img src="assets/cybersight.svg" width="100%" alt="CyberSight"></a>
+<a href="https://github.com/hanlalaibrahim-cn/PhishGuard-Intelligence"><img src="assets/phishguard.svg" width="49%" alt="PhishGuard Intelligence"></a> <a href="https://github.com/hanlalaibrahim-cn/ai-agent-workforce"><img src="assets/agents.svg" width="49%" alt="AI Agent Workforce"></a>
+<img src="assets/aegis.svg" width="49%" alt="Aegis-IDS, in progress"> <img src="assets/research.svg" width="49%" alt="Active Directory attack-path research">
+<img src="assets/h-queue.svg" width="100%" alt="In the lab">
+<img src="assets/q-scan.svg" width="49%" alt="Web Security Scanner, in progress"> <img src="assets/q-ai.svg" width="49%" alt="Controlled AI Environment, in progress">
+<img src="assets/h-train.svg" width="100%" alt="Training">
+<img src="assets/training.svg" width="100%" alt="ADCD, M.E. Cyber Security, B.Tech CSE AI and ML">
+<img src="assets/h-more.svg" width="100%" alt="More projects">
+<a href="https://github.com/hanlalaibrahim-cn/Hanlala-Ibrahim-CN"><img src="assets/m-portfolio.svg" width="100%" alt="Cyber Nomad portfolio"></a>
+<a href="https://github.com/hanlalaibrahim-cn/Cybersecurity-Projects"><img src="assets/m-projects.svg" width="100%" alt="Cybersecurity-Projects (fork)"></a>
+<a href="https://github.com/hanlalaibrahim-cn/Stillbrook"><img src="assets/m-stillbrook.svg" width="100%" alt="Stillbrook (fork)"></a>
 <br><br>
+<a href="https://www.linkedin.com/in/hanlala-ibrahim/"><img src="assets/s-linkedin.svg" width="19%" alt="LinkedIn"></a> <a href="mailto:hanlalaibrahim1@gmail.com"><img src="assets/s-email.svg" width="19%" alt="Email"></a> <a href="https://www.instagram.com/nomad.sec"><img src="assets/s-instagram.svg" width="19%" alt="Instagram"></a> <a href="https://tryhackme.com/p/Hanlala"><img src="assets/s-thm.svg" width="19%" alt="TryHackMe"></a> <a href="https://app.hackthebox.com/users/3918084"><img src="assets/s-htb.svg" width="19%" alt="Hack The Box"></a>
 
-<img src="assets/h-about.svg" alt="About" width="100%">
+<img src="assets/footer.svg" width="100%" alt="Break it. Log it. Detect it.">
 
-I'm a cybersecurity analyst and researcher. I test web applications and Active Directory environments, then read the logs those tests leave behind, since the same attack looks different from each side. Malware analysis is the area I'm learning now.
-
-<br> <img src="assets/h-focus.svg" alt="Focus" width="100%"> <table> <tr> <td width="50%" valign="top"> <b>OFFENSIVE</b><br><br> Web application penetration testing, Active Directory penetration testing and vulnerability validation. </td> <td width="50%" valign="top"> <b>DEFENSIVE</b><br><br> Incident response, evidence analysis, SIEM event correlation and threat detection. </td> </tr> <tr> <td width="50%" valign="top"> <b>RESEARCH</b><br><br> Active Directory attack-path analysis, threat intelligence and malware analysis (in progress). </td> <td width="50%" valign="top"> <b>ENGINEERING</b><br><br> Security automation and tooling for assessment and investigation work. </td> </tr> </table> <br> <img src="assets/h-path.svg" alt="Attack path" width="100%"> <img src="assets/attack-path.svg" alt="Active Directory attack path from foothold to domain admin, with the event that would reveal each step" width="100%">
-
-Every step an attacker takes in a domain leaves an event somewhere. My Active Directory research maps the path and the log that exposes each hop.
-
-<br> <img src="assets/h-projects.svg" alt="Projects" width="100%"> <table> <tr> <td width="50%" valign="top"> <b><a href="https://github.com/hanlalaibrahim-cn/PhishGuard-Intelligence">PhishGuard Intelligence</a></b><br> <img src="assets/b-completed.svg" alt="Completed" height="24"><br><br> Phishing detection and threat intelligence. </td> <td width="50%" valign="top"> <b><a href="https://github.com/hanlalaibrahim-cn/ai-agent-workforce">AI Agent Workforce</a></b><br> <img src="assets/b-published.svg" alt="Published" height="24"><br><br> An AI agent workforce built with MACA, MCF and OVERSEER. </td> </tr> <tr> <td width="50%" valign="top"> <b><a href="https://github.com/hanlalaibrahim-cn/CyberSight">CyberSight</a></b><br> <img src="assets/b-completed.svg" alt="Completed" height="24"><br><br> Active Directory security intelligence platform. </td> <td width="50%" valign="top"> <b>Aegis-IDS</b><br> <img src="assets/b-progress.svg" alt="In progress" height="24"><br><br> Intrusion detection system. </td> </tr> </table>
-
-Research: a graph-based study of Active Directory attack paths, run in a GOAD Mini lab.
-
-<br> <img src="assets/h-training.svg" alt="Training" width="100%">
-Credential	Institution	Status
-INE eCPPT and eCIR	INE	In preparation
-ADCD, Advanced Diploma in Cyber Defence	Red Team Hacker Academy, Velachery, Chennai	Completed
-M.E. Cyber Security	Noorul Islam Centre for Higher Education, Kanyakumari	
-B.Tech CSE, AI and ML	Periyar Maniammai Institute of Science and Technology, Thanjavur	Completed
-
-Practice happens on TryHackMe and Hack The Box.
-
-<br> <img src="assets/h-connect.svg" alt="Connect" width="100%"> <div align="center">
-
-<a href="https://www.linkedin.com/in/hanlala-ibrahim/"><img src="assets/b-linkedin.svg" alt="LinkedIn" height="34"></a> <a href="mailto:hanlalaibrahim1@gmail.com"><img src="assets/b-email.svg" alt="Email" height="34"></a> <a href="https://www.instagram.com/nomad.sec"><img src="assets/b-instagram.svg" alt="Instagram" height="34"></a> <a href="https://tryhackme.com/p/Hanlala"><img src="assets/b-tryhackme.svg" alt="TryHackMe" height="34"></a> <a href="https://app.hackthebox.com/users/3918084"><img src="assets/b-htb.svg" alt="Hack The Box" height="34"></a>
-
-<br> <img src="assets/footer.svg" alt="Stay curious. Stay secure." width="100%"> </div>
+</div>
